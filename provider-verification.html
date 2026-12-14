@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verification queue — BeCause</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .vq-price{text-align:right;flex:0 0 auto;}
+  .vq-price b{display:block;font-size:15px;font-weight:750;color:var(--accent);letter-spacing:-.01em;}
+  .vq-price small{display:block;font-size:9.5px;color:var(--ink-soft);margin-top:1px;}
+  .bio{font-size:11.5px;line-height:1.6;color:var(--ink-2);max-height:74px;overflow:hidden;
+    position:relative;margin:0;}
+  .bio:after{content:"";position:absolute;left:0;right:0;bottom:0;height:26px;
+    background:linear-gradient(to bottom,rgba(255,255,255,0),#fff);}
+  .vq-mid.h3{flex-direction:column;gap:0;}
+</style>
+</head>
+<body>
+<div class="banner"><strong>MOCKUP</strong> — coach records anonymised. No data is written anywhere.</div>
+<div class="shell">
+
+<aside class="sidebar">
+  <div class="sb-brand">BeCause</div>
+  <div class="sb-group">
+    <div class="sb-label">Charity</div>
+    <ul class="sb-nav">
+      <li><a href="charity-brief.html"><span class="dot"></span>Needs brief</a></li>
+      <li><a href="charity-bench.html"><span class="dot"></span>Find providers</a></li>
+      <li><a href="charity-compare.html"><span class="dot"></span>Compare &amp; book</a></li>
+      <li><a href="charity-programme.html"><span class="dot"></span>My programmes</a></li>
+    </ul>
+  </div>
+  <div class="sb-group">
+    <div class="sb-label">Provider</div>
+    <ul class="sb-nav">
+      <li><a href="provider-dashboard.html"><span class="dot"></span>Dashboard</a></li>
+      <li><a href="provider-offering.html"><span class="dot"></span>My offering</a></li>
+    </ul>
+  </div>
+  <div class="sb-group">
+    <div class="sb-label">Ops</div>
+    <ul class="sb-nav">
+      <li><a class="on" href="provider-verification.html"><span class="dot"></span>Verification queue</a></li>
+      <li><a href="join-as-coach.html"><span class="dot"></span>Coach sign-up page</a></li>
+    </ul>
+  </div>
+  <div class="sb-note"><strong>Mockup</strong>Links work. Nothing is saved, submitted or charged.</div>
+</aside>
+
+<div class="main">
+  <div class="topbar">
+    <div class="crumb"><b>BeCause Ops</b><span>/</span>Verification queue</div>
+    <div class="topbar-right">
+      <span class="lang"><a class="on" href="provider-verification.html">EN</a><a href="provider-verification-zh.html">繁中</a></span>
+      <span class="env">Mockup</span>
+      <div class="who"><span class="avatar">OP</span>Ops team</div>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="page-head">
+      <p class="eyebrow">Ops · onboarding</p>
+      <h1>Verification queue</h1>
+      <p class="sub">Three coach submissions received. Read against the platform's own rules, none of the three can be published yet.</p>
+    </div>
+
+    <div class="grid g4 mb">
+      <div class="stat">
+        <div class="k">Submitted</div>
+        <div class="v">3</div>
+        <div class="d">All through the sign-up form</div>
+      </div>
+      <div class="stat bad">
+        <div class="k">Verified</div>
+        <div class="v">0</div>
+        <div class="d">None meets the full bar</div>
+      </div>
+      <div class="stat bad">
+        <div class="k">No insurance</div>
+        <div class="v">3<span style="font-size:15px;color:var(--ink-soft);"> / 3</span></div>
+        <div class="d">The common blocker</div>
+      </div>
+      <div class="stat">
+        <div class="k">Closest to live</div>
+        <div class="v">1</div>
+        <div class="d">Coach B — 2 items outstanding</div>
+      </div>
+    </div>
+
+    <div class="call bad mb">
+      <span class="t">The single finding that matters</span>
+      <p>
+        <strong>All three coaches have no public liability insurance.</strong> One left the field blank, one
+        wrote “n/a”, one did not reach that section. Under the platform's own rules insurance is mandatory,
+        so this is not an administrative detail — it is the thing standing between the entire supply bench
+        and going live.
+      </p>
+    </div>
+
+    <!-- ============ CH-001 ============ -->
+    <div class="vq blocked">
+      <div class="vq-top">
+        <div class="vq-av n">馬</div>
+        <div style="flex:1;min-width:0;">
+          <div class="row" style="gap:8px;">
+            <h3>Coach A <span class="muted" style="font-weight:500;font-size:12px;">anonymised record</span></h3>
+            <span class="b b-bad">4 blocking</span>
+          </div>
+          <div class="sub">CH-001 · 新界東／新界西／九龍 · 廣東話 · contact •••• 3082</div>
+          <div class="meta2">拳擊 · 體能 · 坐姿運動及肌力訓練 · 基礎肌力</div>
+        </div>
+        <div class="vq-price"><b>HK$500</b><small>per hour, all-in</small></div>
+      </div>
+      <div class="vq-mid">
+        <div>
+          <h4>Service profile</h4>
+          <div class="dl"><span>Monthly hours</span><span>30</span></div>
+          <div class="dl"><span>Availability</span><span>Mon/Wed/Sat 早午晚 · Tue/Wed/Thu 早午</span></div>
+          <div class="dl"><span>Bio</span><span style="color:#8f3b35;">Empty</span></div>
+        </div>
+        <div>
+          <h4>Verification</h4>
+          <ul class="creds">
+            <li><span class="tick y">✓</span>All-in price<span class="when">HK$500</span></li>
+            <li><span class="tick n">✗</span>Public liability insurance<span class="when">not supplied</span></li>
+            <li><span class="tick n">✗</span>First aid certificate<span class="when">not supplied</span></li>
+            <li><span class="tick n">✗</span>SCRC check<span class="when">not supplied</span></li>
+            <li><span class="tick n">✗</span>Personal bio<span class="when">empty</span></li>
+            <li><span class="tick w">!</span>Credentials — 1 of 5<span class="when">no issuer or expiry</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="vq-foot">
+        <span class="gaps">Cannot publish — 4 blocking gaps</span>
+        <span class="muted small">Certificate carries no English name; verify against the Chinese name</span>
+        <span class="push"></span>
+        <span class="btn btn-g btn-s">Request documents</span>
+        <span class="btn btn-p btn-s">Review</span>
+      </div>
+    </div>
+
+    <!-- ============ CH-002 ============ -->
+    <div class="vq near">
+      <div class="vq-top">
+        <div class="vq-av a">許</div>
+        <div style="flex:1;min-width:0;">
+          <div class="row" style="gap:8px;">
+            <h3>Coach B <span class="muted" style="font-weight:500;font-size:12px;">anonymised record</span></h3>
+            <span class="b b-warn">2 blocking</span>
+            <span class="b b-ok">Closest to live</span>
+          </div>
+          <div class="sub">CH-002 · all five districts · 廣東話 · contact •••• 1444</div>
+          <div class="meta2">坐姿運動及肌力訓練 · 紓緩伸展 · 基礎肌力 — 全齡康體及運動心理教練，具 SEN 及殘疾人士運動指導資歷</div>
+        </div>
+        <div class="vq-price"><b style="color:#9aa9b0;">—</b><small>price not given</small></div>
+      </div>
+      <div class="vq-mid">
+        <div>
+          <h4>Service profile</h4>
+          <div class="dl"><span>Monthly hours</span><span style="color:#8f3b35;">Not given</span></div>
+          <div class="dl"><span>Availability</span><span>全日 — no days specified</span></div>
+          <div class="dl"><span>Districts</span><span>All five</span></div>
+        </div>
+        <div>
+          <h4>Verification</h4>
+          <ul class="creds">
+            <li><span class="tick y">✓</span>First aid<span class="when">Red Cross · Aug 2028</span></li>
+            <li><span class="tick y">✓</span>SCRC check<span class="when">completed · to 2029</span></li>
+            <li><span class="tick n">✗</span>Public liability insurance<span class="when">“n/a”</span></li>
+            <li><span class="tick n">✗</span>All-in price<span class="when">not given</span></li>
+            <li><span class="tick w">!</span>Credentials — 5 of 5<span class="when">no issuer or expiry on any</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="vq-mid h3" style="padding-top:0;">
+        <div>
+          <h4>Bio submitted</h4>
+          <p class="bio">全齡康體及運動心理教練。服務對象涵蓋幼兒、兒童、青少年、成人、長者及照顧者，具 SEN 及殘疾人士運動指導資歷。現任多間中小學及非牟利機構導師，並擔任「康體助教」職業培訓課程導師。核心專長：籃球專項訓練、功能性體適能、痛症舒緩與功能伸展、歷奇及新興運動、運動心理教練、頌缽身心放鬆。曾為多間金融及商業機構舉辦職場減壓及痛症舒緩工作坊。</p>
+        </div>
+      </div>
+      <div class="vq-foot">
+        <span class="warns">Cannot publish — 2 blocking gaps</span>
+        <span class="muted small">Strongest profile on paper: real corporate and SEN experience, SCRC and first aid both current</span>
+        <span class="push"></span>
+        <span class="btn btn-g btn-s">Request documents</span>
+        <span class="btn btn-p btn-s">Review</span>
+      </div>
+    </div>
+
+    <!-- ============ CH-003 ============ -->
+    <div class="vq blocked">
+      <div class="vq-top">
+        <div class="vq-av n">王</div>
+        <div style="flex:1;min-width:0;">
+          <div class="row" style="gap:8px;">
+            <h3>Coach C <span class="muted" style="font-weight:500;font-size:12px;">anonymised record</span></h3>
+            <span class="b b-bad">6 blocking</span>
+            <span class="b b-mute">Outside current categories</span>
+          </div>
+          <div class="sub">CH-003 · all five districts · 廣東話 · contact •••• 5183</div>
+          <div class="meta2">Declared: 坐姿運動／紓緩伸展／基礎肌力 — but none was actually selected, and “其他” was left blank</div>
+        </div>
+        <div class="vq-price"><b style="color:#9aa9b0;">—</b><small>price not given</small></div>
+      </div>
+      <div class="vq-mid">
+        <div>
+          <h4>What she actually does</h4>
+          <div class="dl"><span>Specialism</span><span>烘焙 · 香薰治療 · 糖藝</span></div>
+          <div class="dl"><span>Training</span><span>HKU Chinese Medicine · Le Cordon Bleu-track patisserie · IFPA/NAHA aromatherapy</span></div>
+          <div class="dl"><span>Charity work</span><span>唐氏綜合症協會 · 乳癌基金會</span></div>
+        </div>
+        <div>
+          <h4>Verification</h4>
+          <ul class="creds">
+            <li><span class="tick n">✗</span>Public liability insurance<span class="when">not supplied</span></li>
+            <li><span class="tick n">✗</span>First aid certificate<span class="when">not supplied</span></li>
+            <li><span class="tick n">✗</span>SCRC check<span class="when">not supplied</span></li>
+            <li><span class="tick n">✗</span>All-in price<span class="when">not given</span></li>
+            <li><span class="tick n">✗</span>Activity category<span class="when">none selected</span></li>
+            <li><span class="tick n">✗</span>Credentials<span class="when">0 of 5 completed</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="vq-foot">
+        <span class="gaps">Cannot publish — 6 blocking gaps</span>
+        <span class="muted small">The form's numbering broke in sections 2 and 3, and every free field was left blank</span>
+        <span class="push"></span>
+        <span class="btn btn-g btn-s">Request documents</span>
+        <span class="btn btn-p btn-s">Review</span>
+      </div>
+    </div>
+
+    <div class="call warn">
+      <span class="t">What the three submissions reveal about the form</span>
+      <p>
+        <strong>Two of three did not give a price.</strong> One left every activity option in place rather
+        than selecting, because the instruction said “請保留適用項目” — keep what applies — which reads as
+        “leave it alone”. <strong>Nobody supplied an issuing body or expiry date for a single
+        professional credential</strong>, even though the field asked for both. And one submission lost its
+        numbering entirely, so fields were skipped without anyone noticing.
+      </p>
+      <p>
+        These are form-design failures, not coach failures. The sign-up page has been rebuilt to fix them:
+        mandatory fields are marked, “其他” becomes a required text field once selected, dates use date
+        inputs rather than free text, and the form cannot be submitted with a mandatory item blank.
+      </p>
+    </div>
+
+    <div class="call">
+      <span class="t">The supply problem this exposes</span>
+      <p>
+        Individual coaches do not carry public liability insurance. That is not unusual — it is expensive
+        for a sole trader and most intermediaries hold a policy at the organisation level. If BeCause
+        insists on per-coach cover, most of the supply bench will never clear verification.
+      </p>
+      <p>
+        <strong>The likely answer is umbrella cover</strong>: the platform holds a group policy and charges
+        it back per session or per month. That unblocks supply, removes the main onboarding objection, and
+        creates a recurring revenue line — while keeping the liability and the audit trail in one place.
+        It also happens to be the strongest reason for a coach to join rather than work independently.
+      </p>
+    </div>
+
+    <div class="row mt">
+      <a class="btn btn-g" href="join-as-coach.html">View the coach sign-up page</a>
+      <span class="muted small push">3 in queue · 0 verified · oldest 0 days</span>
+    </div>
+  </div>
+</div>
+</div>
+</body>
+</html>

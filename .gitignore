@@ -1,0 +1,7 @@
+# Personal data - HK PDPO Cap. 486. Never commit. See coaches/README.md
+coaches/
+
+# Tooling
+.wrangler/
+node_modules/
+.DS_Store

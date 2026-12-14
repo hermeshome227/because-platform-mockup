@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的服務 — BeCause</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .preview-label{
+    font-size:10px;letter-spacing:.06em;font-weight:750;
+    color:var(--ink-soft);margin-bottom:9px;
+  }
+  .pv{
+    border:1px dashed #c6d6db;border-radius:var(--r);padding:15px;background:#fcfefe;
+  }
+  .nooffer{list-style:none;margin:0;padding:0;}
+  .nooffer li{
+    display:flex;gap:8px;font-size:12.4px;color:var(--ink-soft);
+    padding:5px 0;border-bottom:1px solid var(--rule-2);line-height:1.6;
+  }
+  .nooffer li:last-child{border-bottom:none;}
+  .nooffer .x{color:var(--red);font-weight:800;flex:0 0 12px;}
+  .pricebox{
+    background:var(--accent-soft);border:1px solid #cfe4e8;border-radius:9px;
+    padding:15px;margin-top:6px;
+  }
+  .pricebox .big{
+    font-size:26px;font-weight:750;color:var(--accent);
+    display:flex;align-items:baseline;gap:7px;flex-wrap:wrap;
+  }
+  .pricebox .big small{font-size:12px;font-weight:600;color:var(--ink-soft);letter-spacing:0;}
+</style>
+</head>
+<body class="zh">
+<div class="banner"><strong>模型</strong> — 靜態頁面，沒有實際數據。不會真正發佈或儲存。</div>
+<div class="shell">
+
+<aside class="sidebar">
+  <div class="sb-brand">BeCause</div>
+  <div class="sb-group">
+    <div class="sb-label">慈善機構</div>
+    <ul class="sb-nav">
+      <li><a href="charity-brief-zh.html"><span class="dot"></span>需求簡介</a></li>
+      <li><a href="charity-bench-zh.html"><span class="dot"></span>尋找導師</a></li>
+      <li><a href="charity-compare-zh.html"><span class="dot"></span>比較及預約</a></li>
+      <li><a href="charity-programme-zh.html"><span class="dot"></span>我的計劃</a></li>
+    </ul>
+  </div>
+  <div class="sb-group">
+    <div class="sb-label">導師</div>
+    <ul class="sb-nav">
+      <li><a href="provider-dashboard-zh.html"><span class="dot"></span>儀表板</a></li>
+      <li><a class="on" href="provider-offering-zh.html"><span class="dot"></span>我的服務</a></li>
+    </ul>
+  </div>
+  <div class="sb-group">
+    <div class="sb-label">營運</div>
+    <ul class="sb-nav">
+      <li><a href="provider-verification-zh.html"><span class="dot"></span>資歷審核</a></li>
+      <li><a href="join-as-coach-zh.html"><span class="dot"></span>導師登記頁</a></li>
+    </ul>
+  </div>
+  <div class="sb-note"><strong>模型</strong>連結可用，但不會儲存、提交或收費。</div>
+</aside>
+
+<div class="main">
+  <div class="topbar">
+    <div class="crumb"><b>陳家豪</b><span>/</span>我的服務</div>
+    <div class="topbar-right">
+      <span class="lang"><a href="provider-offering.html">EN</a><a class="on" href="provider-offering-zh.html">繁中</a></span>
+      <span class="env">模型</span>
+      <div class="who"><span class="avatar alt">陳</span>導師</div>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="page-head">
+      <p class="eyebrow">服務內容設定</p>
+      <h1>課程規格</h1>
+      <p class="sub">
+        這裡是發佈活動的地方。機構會看到你填寫的每一項，並以此互相比較 — 所以規格比文字描述更重要。
+      </p>
+    </div>
+
+    <div class="split">
+      <div>
+
+        <div class="card mb">
+          <div class="card-h"><h2>課節資料</h2></div>
+          <div class="card-b">
+            <div class="grid g2">
+              <div class="field">
+                <label class="lab">活動</label>
+                <input class="inp" value="坐姿運動及肌力訓練">
+              </div>
+              <div class="field">
+                <label class="lab">時長</label>
+                <input class="inp" value="50 分鐘">
+              </div>
+            </div>
+            <div class="grid g2">
+              <div class="field">
+                <label class="lab">最少人數</label>
+                <input class="inp" value="6">
+              </div>
+              <div class="field">
+                <label class="lab">最多人數</label>
+                <input class="inp" value="14">
+                <div class="hint">超過此人數，課節便不能預約 — 你永遠不需要即場應變。</div>
+              </div>
+            </div>
+            <div class="field">
+              <label class="lab">由誰帶領</label>
+              <input class="inp ro" value="陳家豪 — 三級私人教練（REPs）" readonly>
+              <div class="hint">已核實的是具名導師。更換導師需要重新審批。</div>
+            </div>
+            <div class="field mb0">
+              <label class="lab">場地</label>
+              <div class="chips">
+                <span class="chip on">我到機構場地</span>
+                <span class="chip">由我提供場地</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card mb">
+          <div class="card-h">
+            <h2>包括甚麼</h2>
+            <span class="b b-ok push">已勾選項目即為合約內容</span>
+          </div>
+          <div class="card-b">
+            <div class="chk"><span class="box on"></span><span>教練帶領的熱身及緩和運動</span></div>
+            <div class="chk"><span class="box on"></span><span>提供所有器材</span></div>
+            <div class="chk"><span class="box on"></span><span>每項動作均設坐姿替代</span></div>
+            <div class="chk"><span class="box on"></span><span>不做地面動作</span></div>
+            <div class="chk"><span class="box on"></span><span>按當日組內情況調整課節內容</span></div>
+            <div class="chk"><span class="box on"></span><span>每節後向機構提交書面記錄</span></div>
+            <div class="chk"><span class="box on"></span><span>公眾責任保險 HK$1,000 萬</span></div>
+            <div class="chk" style="margin-bottom:0;"><span class="box on"></span><span>持有急救資格並配備急救用品</span></div>
+          </div>
+        </div>
+
+        <div class="card mb">
+          <div class="card-h">
+            <h2>不提供</h2>
+            <span class="b b-bad push">不能日後追加</span>
+          </div>
+          <div class="card-b">
+            <p class="card-note" style="margin-bottom:11px;">
+              以下都是導師一般會在現場加售的項目。平台不允許這些安排，因此在此列明，而不是讓機構在現場發現。
+            </p>
+            <ul class="nooffer">
+              <li><span class="x">✕</span>超出上限的額外參加者</li>
+              <li><span class="x">✕</span>延長至超過所列時長</li>
+              <li><span class="x">✕</span>器材租用或附加活動</li>
+              <li><span class="x">✕</span>所列地區以外的交通安排</li>
+              <li><span class="x">✕</span>全包價格以外的任何收費</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-h"><h2>價格</h2></div>
+          <div class="card-b">
+            <div class="pricebox">
+              <label class="lab" style="color:var(--accent);">全包價格，每節</label>
+              <div class="big">HK$1,150 <small>最多 14 人</small></div>
+              <p class="tiny" style="margin:9px 0 0;color:var(--ink-2);">
+                這是機構支付的總額。平台內沒有附加收費欄位，亦無法在現場加收費用。
+              </p>
+            </div>
+
+            <div class="call warn" style="margin-top:14px;">
+              <span class="t">如果你需要更高的收費</span>
+              <p>
+                請設定更高的全包價格。該價格會與你的核實記錄一併顯示，並在相同基礎上與其他導師比較。
+                你不能做的是低價報價，然後在當日補回差額。
+              </p>
+            </div>
+
+            <div class="divider"></div>
+            <div class="grid g2">
+              <div class="field mb0">
+                <label class="lab">你每節實收</label>
+                <input class="inp ro" value="HK$920（全包價格的 80%）" readonly>
+              </div>
+              <div class="field mb0">
+                <label class="lab">平台費用</label>
+                <input class="inp ro" value="HK$230（20%）" readonly>
+                <div class="hint">涵蓋保險、統籌、付款處理及壞帳。</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt">
+          <span class="btn btn-p">發佈服務</span>
+          <a class="btn btn-g" href="provider-dashboard-zh.html">儲存草稿</a>
+          <span class="muted small push">任何改動都需要重新核實後才會上架</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="preview-label">機構會看到甚麼</div>
+        <div class="pv mb">
+          <div class="row" style="gap:8px;margin-bottom:8px;">
+            <span class="prov-av" style="width:34px;height:34px;flex:0 0 34px;border-radius:7px;font-size:12px;">陳</span>
+            <div>
+              <strong style="font-size:13px;">陳家豪</strong>
+              <div class="tiny muted">私人教練 · 11 年經驗</div>
+            </div>
+            <span class="b b-ok push">✓ 已核實</span>
+          </div>
+          <div class="spec">
+            <span>50 分鐘</span><span>最多 14 人</span><span>廣東話 · 英語</span>
+            <span>坐姿替代</span><span>不做地面動作</span>
+          </div>
+          <div class="row" style="margin-top:10px;padding-top:10px;border-top:1px solid var(--rule-2);">
+            <div>
+              <div style="font-size:16px;font-weight:750;color:var(--accent);">HK$1,150</div>
+              <div class="tiny muted">全包，每節</div>
+            </div>
+            <span class="b b-mute push">3 間機構再次預約</span>
+          </div>
+        </div>
+
+        <div class="call">
+          <span class="t">定義整個產品的一條規則</span>
+          <p>
+            這個平台裡沒有「附加項目」、「額外收費」或「附加費」這個物件。這是刻意的限制，不是疏忽：
+            在現場突然出現的隱藏收費，正是機構最不信任獨立導師的地方。
+          </p>
+        </div>
+
+        <div class="card mt">
+          <div class="card-h"><h3>可預約時間</h3></div>
+          <div class="card-b">
+            <div class="kv"><span>星期二</span><span>09:00 – 13:00</span></div>
+            <div class="kv"><span>星期四</span><span>09:00 – 13:00</span></div>
+            <div class="kv"><span>星期五</span><span>14:00 – 18:00</span></div>
+            <div class="divider" style="margin:12px 0;"></div>
+            <p class="tiny muted mb0">
+              以每週重複時段發佈，機構可以預約整個系列，而非單一堂。可設定暫停日期。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>比較及預約 — BeCause</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  table.cmp td.diff{background:#fdf9ee;}
+  table.cmp th.pcol{width:33%;}
+  .phead{display:flex;gap:10px;align-items:center;}
+  .phead .prov-av{width:32px;height:32px;flex:0 0 32px;font-size:12px;border-radius:7px;}
+  .phead b{display:block;font-size:13px;color:var(--ink);letter-spacing:0;}
+  .phead span{font-size:10px;color:var(--ink-soft);font-weight:600;letter-spacing:0;}
+  .pack{list-style:none;margin:0;padding:0;}
+  .pack li{display:flex;gap:8px;font-size:12.4px;padding:5px 0;color:var(--ink-2);line-height:1.6;}
+  .pack .f{color:var(--accent);font-weight:750;flex:0 0 14px;}
+  .step{display:flex;gap:9px;align-items:flex-start;font-size:12.4px;padding:6px 0;}
+  .step .i{width:16px;height:16px;border-radius:50%;flex:0 0 16px;display:flex;align-items:center;
+    justify-content:center;font-size:9px;font-weight:800;margin-top:2px;}
+  .step .i.done{background:var(--green-soft);color:var(--green);}
+  .step .i.wait{background:#f0f4f5;color:var(--ink-soft);}
+</style>
+</head>
+<body class="zh">
+<div class="banner"><strong>模型</strong> — 靜態頁面，沒有實際數據。不會真正預約或收費。</div>
+<div class="shell">
+
+<aside class="sidebar">
+  <div class="sb-brand">BeCause</div>
+  <div class="sb-group">
+    <div class="sb-label">慈善機構</div>
+    <ul class="sb-nav">
+      <li><a href="charity-brief-zh.html"><span class="dot"></span>需求簡介</a></li>
+      <li><a href="charity-bench-zh.html"><span class="dot"></span>尋找導師</a></li>
+      <li><a class="on" href="charity-compare-zh.html"><span class="dot"></span>比較及預約</a></li>
+      <li><a href="charity-programme-zh.html"><span class="dot"></span>我的計劃</a></li>
+    </ul>
+  </div>
+  <div class="sb-group">
+    <div class="sb-label">導師</div>
+    <ul class="sb-nav">
+      <li><a href="provider-dashboard-zh.html"><span class="dot"></span>儀表板</a></li>
+      <li><a href="provider-offering-zh.html"><span class="dot"></span>我的服務</a></li>
+    </ul>
+  </div>
+  <div class="sb-group">
+    <div class="sb-label">營運</div>
+    <ul class="sb-nav">
+      <li><a href="provider-verification-zh.html"><span class="dot"></span>資歷審核</a></li>
+      <li><a href="join-as-coach-zh.html"><span class="dot"></span>導師登記頁</a></li>
+    </ul>
+  </div>
+  <div class="sb-note"><strong>模型</strong>連結可用，但不會儲存、提交或收費。</div>
+</aside>
+
+<div class="main">
+  <div class="topbar">
+    <div class="crumb"><b>聖瑪利社區服務</b><span>/</span>比較及預約</div>
+    <div class="topbar-right">
+      <span class="lang"><a href="charity-compare.html">EN</a><a class="on" href="charity-compare-zh.html">繁中</a></span>
+      <span class="env">模型</span>
+      <div class="who"><span class="avatar">PM</span>計劃主任</div>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="page-head">
+      <p class="eyebrow">第 3 步，共 3 步</p>
+      <h1>比較及預約</h1>
+      <p class="sub">兩位導師都符合簡介的所有要求。差別在於價格、資歷級別，以及輪椅使用者的安排。</p>
+    </div>
+
+    <div class="split">
+      <div>
+
+        <div class="card flush mb">
+          <table class="d cmp">
+            <thead>
+              <tr>
+                <th style="width:29%">要求</th>
+                <th class="pcol">
+                  <div class="phead"><span class="prov-av">陳</span><span><b>陳家豪</b><span>私人教練</span></span></div>
+                </th>
+                <th class="pcol">
+                  <div class="phead"><span class="prov-av alt2">黃</span><span><b>黃美玲</b><span>椅子瑜伽導師</span></span></div>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>核實狀態</td><td><span class="b b-ok">✓ 已核實</span></td><td><span class="b b-ok">✓ 已核實</span></td></tr>
+              <tr><td>資歷</td><td>三級私人教練（REPs）</td><td>Yoga Alliance RYT-500</td></tr>
+              <tr><td>急救證書</td><td>有效至 2027 年 11 月</td><td>有效至 2027 年 8 月</td></tr>
+              <tr><td>保護弱勢成人訓練</td><td>有效至 2027 年 6 月</td><td>有效至 2027 年 3 月</td></tr>
+              <tr><td>公眾責任保險</td><td><strong>HK$1,000 萬</strong> — 至 2027 年 1 月</td><td>HK$500 萬 — 至 2027 年 9 月</td></tr>
+              <tr><td>語言</td><td>廣東話、英語</td><td>廣東話</td></tr>
+              <tr class="diff"><td>無障礙安排</td><td>每項動作設坐姿替代；不做地面動作</td><td><strong>輪椅使用者可參與</strong>；兼容聽覺輔助系統</td></tr>
+              <tr><td>最多人數</td><td>14</td><td>12</td></tr>
+              <tr><td>每節時長</td><td>50 分鐘</td><td>45 分鐘</td></tr>
+              <tr><td>可預約時間</td><td>逢星期二、四上午</td><td>逢星期三、五上午</td></tr>
+              <tr class="diff"><td><strong>全包價格（每節）</strong></td><td><strong>HK$1,150</strong></td><td><strong>HK$1,050</strong></td></tr>
+              <tr class="diff"><td><strong>計劃總額（10 節）</strong></td><td><strong>HK$11,500</strong></td><td><strong>HK$10,500</strong></td></tr>
+              <tr><td>曾再次預約</td><td>3 間機構</td><td>1 間機構</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="call mb">
+          <span class="t">取捨說明白</span>
+          <p>
+            黃美玲整個計劃便宜 HK$1,000，並可容納輪椅使用者；陳家豪則持有較高級別的私人教練資歷、
+            公眾責任保險額度為對方兩倍，而且已有三間機構再次預約。你的簡介目前沒有輪椅使用者，但列明了
+            「無梯級直達」及「聽覺輔助系統」。
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-h">
+            <h2>採購文件包</h2>
+            <span class="b b-info push">可供審核的記錄</span>
+          </div>
+          <div class="card-b">
+            <p class="card-note" style="margin-bottom:11px;">
+              一份文件，包含董事會、資助機構或審計人員會問到的所有資料。由已核實的記錄自動生成，
+              並非人手填寫。
+            </p>
+            <ul class="pack">
+              <li><span class="f">›</span>導師協議及已簽署條款</li>
+              <li><span class="f">›</span>資歷證書，附核實日期</li>
+              <li><span class="f">›</span>公眾責任保險證書（HK$1,000 萬，2027 年 1 月到期）</li>
+              <li><span class="f">›</span>保護措施聲明及政策摘要</li>
+              <li><span class="f">›</span>課程規格 — 包括及不包括的範圍</li>
+              <li><span class="f">›</span>價格表 — 單一全包價格，沒有額外收費</li>
+              <li><span class="f">›</span>選擇理據記錄：這份簡介及這次比較</li>
+            </ul>
+            <div class="divider"></div>
+            <div class="row">
+              <span class="btn btn-p btn-s">生成文件包（PDF）</span>
+              <span class="tiny muted">此模型不會實際生成</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="card mb">
+          <div class="card-h"><h3>計劃成本</h3></div>
+          <div class="card-b">
+            <div class="kv"><span>12 位參加者 × 10 節</span><span>120 個名額</span></div>
+            <div class="kv"><span>陳家豪，全包</span><span>HK$1,150 × 10</span></div>
+            <div class="kv"><span><strong>計劃總額</strong></span><span><strong>HK$11,500</strong></span></div>
+            <div class="divider" style="margin:12px 0;"></div>
+            <div class="kv"><span>預算上限</span><span>HK$12,000</span></div>
+            <div class="kv"><span>剩餘</span><span style="color:var(--green);">HK$500</span></div>
+            <div style="margin:11px 0 7px;" class="bar a"><i style="width:96%"></i></div>
+            <p class="tiny muted mb0">已使用 96% 預算。預約後不能加收任何費用。</p>
+          </div>
+        </div>
+
+        <div class="card mb">
+          <div class="card-h"><h3>審批</h3></div>
+          <div class="card-b">
+            <div class="step"><span class="i done">✓</span><span><strong>計劃主任</strong><br><span class="tiny muted">你 · 2026 年 9 月 26 日</span></span></div>
+            <div class="step"><span class="i wait">2</span><span><strong>中心主任</strong><br><span class="tiny muted">待批核 — 已以電郵通知</span></span></div>
+            <div class="step"><span class="i wait">3</span><span><strong>財務</strong><br><span class="tiny muted">排隊中 — 對應 CC-4410</span></span></div>
+            <div class="divider" style="margin:12px 0;"></div>
+            <p class="tiny muted mb0">每個簽署都會記錄在這份簡介之上，並出現在採購文件包內。</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-b">
+            <a class="btn btn-p" href="charity-programme-zh.html" style="display:block;text-align:center;">確認預約</a>
+            <p class="tiny muted" style="margin:9px 0 0;text-align:center;">
+              2026 年 10 月 5 日該週開始。<br>第 1 節前 7 日可免費取消。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt">
+      <a class="btn btn-g" href="charity-bench-zh.html">返回候選名單</a>
+      <span class="muted small push">第 3 步，共 3 步</span>
+    </div>
+  </div>
+</div>
+</div>
+</body>
+</html>

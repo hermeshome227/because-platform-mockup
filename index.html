@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BeCause — 精簡平台模型</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .cover{max-width:1040px;margin:0 auto;padding:44px 26px 60px;position:relative;}
+  .lang-float{position:absolute;top:44px;right:26px;}
+  .cov-brand{font-size:15px;font-weight:750;color:var(--accent);letter-spacing:0;}
+  .cov-brand:after{content:"精簡平台 · 第一階段模型";display:block;font-size:10px;
+    letter-spacing:.1em;color:var(--ink-soft);font-weight:700;margin-top:5px;}
+  .cov-h{font-size:32px;line-height:1.3;letter-spacing:0;margin:26px 0 10px;max-width:24em;}
+  .cov-sub{font-size:15px;color:var(--ink-soft);max-width:44em;line-height:1.75;margin:0 0 26px;}
+  .scope{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px;}
+  .scope .card{padding:16px 18px;}
+  .scope h3{font-size:12px;letter-spacing:.06em;color:var(--ink-soft);margin-bottom:9px;}
+  .scope ul{margin:0;padding-left:17px;font-size:13px;color:var(--ink-2);}
+  .scope li{margin-bottom:5px;}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:28px;}
+  .sc{
+    display:block;background:#fff;border:1px solid var(--rule);border-radius:var(--r);
+    padding:17px 18px;box-shadow:var(--shadow);color:inherit;
+  }
+  .sc:hover{border-color:var(--accent);text-decoration:none;transform:translateY(-1px);transition:.12s;}
+  .sc .n{font-size:10px;letter-spacing:.08em;color:var(--accent);font-weight:750;}
+  .sc h3{margin:6px 0 5px;font-size:15.5px;}
+  .sc p{margin:0;font-size:12.8px;color:var(--ink-soft);line-height:1.65;}
+  .sc .fn{font-size:10.5px;color:#9db2bb;margin-top:8px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;}
+  .side-h{font-size:11.5px;letter-spacing:.06em;color:var(--ink-soft);font-weight:750;margin:0 0 10px;}
+  @media(max-width:760px){.cards,.scope{grid-template-columns:1fr;}.lang-float{position:static;margin-bottom:18px;}}
+</style>
+</head>
+<body class="zh">
+<div class="banner"><strong>模型</strong> — 靜態頁面，沒有實際數據，沒有 JavaScript。機構、導師和數字均為虛構。</div>
+
+<div class="cover">
+  <div class="lang-float">
+    <span class="lang"><a href="index-en.html">EN</a><a class="on" href="index.html">繁中</a></span>
+  </div>
+
+  <div class="cov-brand">BeCause</div>
+
+  <h1 class="cov-h">精簡平台</h1>
+  <p class="cov-sub">
+    第一階段：讓慈善機構挑選服務提供者、讓導師發佈活動的最小可行產品。六個畫面，涵蓋交易的兩方。
+  </p>
+
+  <div class="scope">
+    <div class="card">
+      <h3>本階段包括</h3>
+      <ul>
+        <li>導師檔案與資歷錢包</li>
+        <li>課程規格設定 — 全包價格</li>
+        <li>機構需求簡介</li>
+        <li>候選名單、比較與預約</li>
+        <li>預算上限與審批流程</li>
+        <li>計劃進度與資助報告</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>刻意不做</h3>
+      <ul>
+        <li>消費者市場 — 沒有公眾註冊</li>
+        <li>應用程式內聊天 — 香港以 WhatsApp 為主</li>
+        <li>手機應用程式</li>
+        <li>自動配對或 AI 推薦</li>
+        <li>公開評分與評論</li>
+        <li>多個服務範疇</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="side-h">機構方 — 聖瑪利社區服務（虛構）</p>
+  <div class="cards" style="margin-bottom:30px;">
+    <a class="sc" href="charity-brief-zh.html">
+      <span class="n">01 · 需求簡介</span>
+      <h3>說明你的需要</h3>
+      <p>結構化需求：服務對象、無障礙要求、節數、場地、語言及預算。讓導師能夠具體回應。</p>
+      <div class="fn">charity-brief-zh.html</div>
+    </a>
+    <a class="sc" href="charity-bench-zh.html">
+      <span class="n">02 · 尋找導師</span>
+      <h3>已核實名單</h3>
+      <p>按活動、地區、語言及無障礙要求篩選。資歷附核實日期 — 包括一位保險已過期的導師。</p>
+      <div class="fn">charity-bench-zh.html</div>
+    </a>
+    <a class="sc" href="charity-compare-zh.html">
+      <span class="n">03 · 比較及預約</span>
+      <h3>有據可依的選擇</h3>
+      <p>並列比較、計劃總成本、預算上限檢查、審批流程，以及採購文件包。</p>
+      <div class="fn">charity-compare-zh.html</div>
+    </a>
+    <a class="sc" href="charity-programme-zh.html">
+      <span class="n">04 · 計劃管理</span>
+      <h3>執行計劃</h3>
+      <p>每節出席記錄、持續參與率（對照 13 至 36 節的實證）、支出對比預算、資助報告。</p>
+      <div class="fn">charity-programme-zh.html</div>
+    </a>
+  </div>
+
+    <p class="side-h">導師方 — 陳家豪，私人教練（虛構）</p>
+  <div class="cards">
+    <a class="sc" href="provider-dashboard-zh.html">
+      <span class="n">05 · 儀表板</span>
+      <h3>工作、收入、資歷</h3>
+      <p>已預約與可預約時數、收入與付款日期，以及資歷一旦過期即自動下架的資歷錢包。</p>
+      <div class="fn">provider-dashboard-zh.html</div>
+    </a>
+    <a class="sc" href="provider-offering-zh.html">
+      <span class="n">06 · 服務內容</span>
+      <h3>課程規格</h3>
+      <p>發佈活動的地方。單一全包價格、勾選式的服務範圍，以及一個不存在的附加收費欄位。</p>
+      <div class="fn">provider-offering-zh.html</div>
+    </a>
+  </div>
+
+  <p class="side-h">營運 — 內部（真實導師提交，聯絡資料已遮蔽）</p>
+  <div class="cards">
+    <a class="sc" href="provider-verification-zh.html">
+      <span class="n">07 · 營運</span>
+      <h3>資歷審核</h3>
+      <p>三份真實導師提交，按平台本身的規則審核。三位均未可發佈 — 全部沒有公眾責任保險。</p>
+      <div class="fn">provider-verification-zh.html</div>
+    </a>
+    <a class="sc" href="join-as-coach-zh.html">
+      <span class="n">08 · 營運</span>
+      <h3>導師登記</h3>
+      <p>公開的入駐表格。強制欄位有標示、日期改用日期輸入，並提供團體保險的申請途徑。</p>
+      <div class="fn">join-as-coach-zh.html</div>
+    </a>
+  </div>
+</div>
+</body>
+</html>

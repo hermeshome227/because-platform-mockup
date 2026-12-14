@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BeCause — Thin Platform Mockup</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .cover{max-width:1040px;margin:0 auto;padding:44px 26px 60px;position:relative;}
+  .lang-float{position:absolute;top:44px;right:26px;}
+  @media(max-width:760px){.lang-float{position:static;margin-bottom:18px;}}
+  .cov-brand{font-size:15px;font-weight:750;letter-spacing:-.01em;color:var(--accent);}
+  .cov-brand:after{content:"THIN PLATFORM · PHASE 1 MOCKUP";display:block;font-size:9.5px;
+    letter-spacing:.17em;color:var(--ink-soft);font-weight:700;margin-top:5px;}
+  .cov-h{font-size:32px;line-height:1.14;letter-spacing:-.03em;margin:26px 0 10px;max-width:20em;}
+  .cov-sub{font-size:15px;color:var(--ink-soft);max-width:56ch;line-height:1.55;margin:0 0 26px;}
+  .scope{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px;}
+  .scope .card{padding:16px 18px;}
+  .scope h3{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:9px;}
+  .scope ul{margin:0;padding-left:17px;font-size:12.8px;color:var(--ink-2);}
+  .scope li{margin-bottom:5px;}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:28px;}
+  .sc{
+    display:block;background:#fff;border:1px solid var(--rule);border-radius:var(--r);
+    padding:17px 18px;box-shadow:var(--shadow);color:inherit;
+  }
+  .sc:hover{border-color:var(--accent);text-decoration:none;transform:translateY(-1px);transition:.12s;}
+  .sc .n{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);font-weight:750;}
+  .sc h3{margin:6px 0 5px;font-size:15px;}
+  .sc p{margin:0;font-size:12.5px;color:var(--ink-soft);line-height:1.5;}
+  .sc .fn{font-size:10.5px;color:#9db2bb;margin-top:8px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;}
+  .side-h{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-soft);font-weight:750;margin:0 0 10px;}
+  @media(max-width:760px){.cards,.scope{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<div class="banner"><strong>MOCKUP</strong> — static screens, no working data, no JavaScript. Fictional charity, providers and figures.</div>
+
+<div class="cover">
+  <div class="lang-float"><span class="lang"><a class="on" href="index-en.html">EN</a><a href="index.html">繁中</a></span></div>
+
+  <div class="cov-brand">BeCause</div>
+
+  <h1 class="cov-h">Thin platform</h1>
+  <p class="cov-sub">
+    Phase 1 only: the smallest product that lets a charity choose a provider and a provider publish
+    an activity. Six screens covering both sides of the transaction.
+  </p>
+
+  <div class="scope">
+    <div class="card">
+      <h3>In scope</h3>
+      <ul>
+        <li>Provider profile and credential wallet</li>
+        <li>Session spec builder — fixed, all-in price</li>
+        <li>Charity needs brief</li>
+        <li>Shortlist, compare and book</li>
+        <li>Budget hard-cap and approval chain</li>
+        <li>Programme tracking and funder report</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Deliberately excluded</h3>
+      <ul>
+        <li>Consumer marketplace — no public sign-up</li>
+        <li>In-app chat — WhatsApp owns this in Hong Kong</li>
+        <li>Native mobile app</li>
+        <li>Automated matching or AI shortlisting</li>
+        <li>Public ratings and reviews</li>
+        <li>Multi-vertical support</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="side-h">Charity side — St Mary's Community Services (fictional)</p>
+  <div class="cards" style="margin-bottom:30px;">
+    <a class="sc" href="charity-brief.html">
+      <span class="n">01 · Needs brief</span>
+      <h3>Describe what you need</h3>
+      <p>Structured request: beneficiary group, accessibility, sessions, venue, language and budget. Produces something a provider can actually answer.</p>
+      <div class="fn">charity-brief.html</div>
+    </a>
+    <a class="sc" href="charity-bench.html">
+      <span class="n">02 · Find providers</span>
+      <h3>The vetted bench</h3>
+      <p>Filter by activity, district, language and accessibility. Verification shown with dates — including a provider whose insurance has lapsed.</p>
+      <div class="fn">charity-bench.html</div>
+    </a>
+    <a class="sc" href="charity-compare.html">
+      <span class="n">03 · Compare &amp; book</span>
+      <h3>Defensible choice</h3>
+      <p>Side-by-side comparison, total programme cost, budget cap check, approval chain, and the procurement pack.</p>
+      <div class="fn">charity-compare.html</div>
+    </a>
+    <a class="sc" href="charity-programme.html">
+      <span class="n">04 · Programme</span>
+      <h3>Running the programme</h3>
+      <p>Attendance each week, repeat participation against the 13–36 session evidence, spend against budget, funder report.</p>
+      <div class="fn">charity-programme.html</div>
+    </a>
+  </div>
+
+    <p class="side-h">Provider side — Ares Chan, personal trainer (fictional)</p>
+  <div class="cards">
+    <a class="sc" href="provider-dashboard.html">
+      <span class="n">05 · Dashboard</span>
+      <h3>Work, money, credentials</h3>
+      <p>Booked versus available hours, earnings and payout dates, and a credential wallet that suspends the offering when something lapses.</p>
+      <div class="fn">provider-dashboard.html</div>
+    </a>
+    <a class="sc" href="provider-offering.html">
+      <span class="n">06 · Offering builder</span>
+      <h3>The session spec</h3>
+      <p>Where an activity gets published. One all-in price, a ticked list of what is included, and no field for an extra charge.</p>
+      <div class="fn">provider-offering.html</div>
+    </a>
+  </div>
+
+  <p class="side-h">Ops — internal (real coach submissions, contact details masked)</p>
+  <div class="cards">
+    <a class="sc" href="provider-verification.html">
+      <span class="n">07 · Ops</span>
+      <h3>Verification queue</h3>
+      <p>Three real coach submissions, checked against the platform's own rules. None is publishable yet — all three lack public liability insurance.</p>
+      <div class="fn">provider-verification.html</div>
+    </a>
+    <a class="sc" href="join-as-coach.html">
+      <span class="n">08 · Ops</span>
+      <h3>Coach sign-up</h3>
+      <p>The public onboarding form. Mandatory fields marked, dates as date inputs, and a route to platform group insurance.</p>
+      <div class="fn">join-as-coach.html</div>
+    </a>
+  </div>
+</div>
+</body>
+</html>

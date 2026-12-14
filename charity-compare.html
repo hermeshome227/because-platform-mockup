@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare &amp; book — BeCause</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  table.cmp td.diff{background:#fdf9ee;}
+  table.cmp th.pcol{width:33%;}
+  .phead{display:flex;gap:10px;align-items:center;}
+  .phead .prov-av{width:32px;height:32px;flex:0 0 32px;font-size:11px;border-radius:7px;}
+  .phead b{display:block;font-size:13px;color:var(--ink);letter-spacing:0;}
+  .phead span{font-size:10px;color:var(--ink-soft);font-weight:600;letter-spacing:0;text-transform:none;}
+  .pack{list-style:none;margin:0;padding:0;}
+  .pack li{display:flex;gap:8px;font-size:12.2px;padding:5px 0;color:var(--ink-2);}
+  .pack .f{color:var(--accent);font-weight:750;flex:0 0 14px;}
+  .step{display:flex;gap:9px;align-items:flex-start;font-size:12.2px;padding:6px 0;}
+  .step .i{width:16px;height:16px;border-radius:50%;flex:0 0 16px;display:flex;align-items:center;
+    justify-content:center;font-size:9px;font-weight:800;margin-top:1px;}
+  .step .i.done{background:var(--green-soft);color:var(--green);}
+  .step .i.wait{background:#f0f4f5;color:var(--ink-soft);}
+</style>
+</head>
+<body>
+<div class="banner"><strong>MOCKUP</strong> — static screen, no working data. Nothing is booked or charged.</div>
+<div class="shell">
+
+<aside class="sidebar">
+  <div class="sb-brand">BeCause</div>
+  <div class="sb-group">
+    <div class="sb-label">Charity</div>
+    <ul class="sb-nav">
+      <li><a href="charity-brief.html"><span class="dot"></span>Needs brief</a></li>
+      <li><a href="charity-bench.html"><span class="dot"></span>Find providers</a></li>
+      <li><a class="on" href="charity-compare.html"><span class="dot"></span>Compare &amp; book</a></li>
+      <li><a href="charity-programme.html"><span class="dot"></span>My programmes</a></li>
+    </ul>
+  </div>
+  <div class="sb-group">
+    <div class="sb-label">Provider</div>
+    <ul class="sb-nav">
+      <li><a href="provider-dashboard.html"><span class="dot"></span>Dashboard</a></li>
+      <li><a href="provider-offering.html"><span class="dot"></span>My offering</a></li>
+    </ul>
+  </div>
+  <div class="sb-group">
+    <div class="sb-label">Ops</div>
+    <ul class="sb-nav">
+      <li><a href="provider-verification.html"><span class="dot"></span>Verification queue</a></li>
+      <li><a href="join-as-coach.html"><span class="dot"></span>Coach sign-up page</a></li>
+    </ul>
+  </div>
+  <div class="sb-note"><strong>Mockup</strong>Links work. Nothing is saved, submitted or charged.</div>
+</aside>
+
+<div class="main">
+  <div class="topbar">
+    <div class="crumb"><b>St Mary's Community Services</b><span>/</span>Compare &amp; book</div>
+    <div class="topbar-right">
+      <span class="lang"><a class="on" href="charity-compare.html">EN</a><a href="charity-compare-zh.html">繁中</a></span>
+      <span class="env">Mockup</span>
+      <div class="who"><span class="avatar">PM</span>Programme manager</div>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="page-head">
+      <p class="eyebrow">Step 3 of 3</p>
+      <h1>Compare and book</h1>
+      <p class="sub">Both providers meet every requirement in the brief. The differences are the price, the certification level and the wheelchair routine.</p>
+    </div>
+
+    <div class="split">
+      <div>
+
+        <div class="card flush mb">
+          <table class="d cmp">
+            <thead>
+              <tr>
+                <th style="width:29%">Requirement</th>
+                <th class="pcol">
+                  <div class="phead"><span class="prov-av">AC</span><span><b>Ares Chan</b><span>Personal trainer</span></span></div>
+                </th>
+                <th class="pcol">
+                  <div class="phead"><span class="prov-av alt2">WM</span><span><b>Wong Mei-ling</b><span>Chair yoga instructor</span></span></div>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Verification</td><td><span class="b b-ok">✓ Verified</span></td><td><span class="b b-ok">✓ Verified</span></td></tr>
+              <tr><td>Qualification</td><td>Level 3 Personal Trainer (REPs)</td><td>Yoga Alliance RYT-500</td></tr>
+              <tr><td>First aid</td><td>Valid to Nov 2027</td><td>Valid to Aug 2027</td></tr>
+              <tr><td>Safeguarding (vulnerable adults)</td><td>Valid to Jun 2027</td><td>Valid to Mar 2027</td></tr>
+              <tr><td>Public liability cover</td><td><strong>HK$10m</strong> — to Jan 2027</td><td>HK$5m — to Sep 2027</td></tr>
+              <tr><td>Language</td><td>Cantonese, English</td><td>Cantonese</td></tr>
+              <tr class="diff"><td>Accessibility</td><td>Seated alternative for every exercise; no floor work</td><td><strong>Wheelchair-accessible routine</strong>; hearing-loop compatible</td></tr>
+              <tr><td>Max participants</td><td>14</td><td>12</td></tr>
+              <tr><td>Session length</td><td>50 minutes</td><td>45 minutes</td></tr>
+              <tr><td>Availability</td><td>Tuesday &amp; Thursday mornings</td><td>Wednesday &amp; Friday mornings</td></tr>
+              <tr class="diff"><td><strong>All-in price per session</strong></td><td><strong>HK$1,150</strong></td><td><strong>HK$1,050</strong></td></tr>
+              <tr class="diff"><td><strong>Programme total (10 sessions)</strong></td><td><strong>HK$11,500</strong></td><td><strong>HK$10,500</strong></td></tr>
+              <tr><td>Rebooked by</td><td>3 charities</td><td>1 charity</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="call mb">
+          <span class="t">The trade-off, stated plainly</span>
+          <p>
+            Wong Mei-ling is HK$1,000 cheaper across the programme and can accommodate a wheelchair user;
+            Ares Chan holds a higher level of personal-training certification, carries twice the public
+            liability cover, and three organisations have rebooked him. Your brief does not currently
+            include a wheelchair user, but it does list “step-free access” and “hearing loop”.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-h">
+            <h2>Procurement pack</h2>
+            <span class="b b-info push">The audit trail</span>
+          </div>
+          <div class="card-b">
+            <p class="card-note" style="margin-bottom:11px;">
+              One document containing everything a board, a funder or an auditor would ask for. Generated
+              from verified records, not typed up by hand.
+            </p>
+            <ul class="pack">
+              <li><span class="f">›</span>Provider agreement and signed terms</li>
+              <li><span class="f">›</span>Qualification certificates, with verification dates</li>
+              <li><span class="f">›</span>Public liability insurance certificate (HK$10m, expires Jan 2027)</li>
+              <li><span class="f">›</span>Safeguarding declaration and policy summary</li>
+              <li><span class="f">›</span>Session specification — inclusions and exclusions</li>
+              <li><span class="f">›</span>Price schedule — one all-in rate, no additional charges</li>
+              <li><span class="f">›</span>Reason-for-selection record: this brief and this comparison</li>
+            </ul>
+            <div class="divider"></div>
+            <div class="row">
+              <span class="btn btn-p btn-s">Generate pack (PDF)</span>
+              <span class="tiny muted">Inert in this mockup</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- right rail -->
+      <div>
+        <div class="card mb">
+          <div class="card-h"><h3>Programme cost</h3></div>
+          <div class="card-b">
+            <div class="kv"><span>12 participants × 10 sessions</span><span>120 places</span></div>
+            <div class="kv"><span>Ares Chan, all-in</span><span>HK$1,150 × 10</span></div>
+            <div class="kv"><span><strong>Programme total</strong></span><span><strong>HK$11,500</strong></span></div>
+            <div class="divider" style="margin:12px 0;"></div>
+            <div class="kv"><span>Budget cap</span><span>HK$12,000</span></div>
+            <div class="kv"><span>Remaining</span><span style="color:var(--green);">HK$500</span></div>
+            <div style="margin:11px 0 7px;" class="bar a"><i style="width:96%"></i></div>
+            <p class="tiny muted mb0">96% of budget committed. No charges can be added after booking.</p>
+          </div>
+        </div>
+
+        <div class="card mb">
+          <div class="card-h"><h3>Approval</h3></div>
+          <div class="card-b">
+            <div class="step"><span class="i done">✓</span><span><strong>Programme manager</strong><br><span class="tiny muted">You · 26 Sep 2026</span></span></div>
+            <div class="step"><span class="i wait">2</span><span><strong>Centre head</strong><br><span class="tiny muted">Awaiting — notified by email</span></span></div>
+            <div class="step"><span class="i wait">3</span><span><strong>Finance</strong><br><span class="tiny muted">Queued against CC-4410</span></span></div>
+            <div class="divider" style="margin:12px 0;"></div>
+            <p class="tiny muted mb0">Each signature is logged against this brief and appears in the procurement pack.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-b">
+            <a class="btn btn-p" href="charity-programme.html" style="display:block;text-align:center;">Confirm booking</a>
+            <p class="tiny muted" style="margin:9px 0 0;text-align:center;">
+              Starts week of 5 October 2026.<br>Cancel free up to 7 days before session 1.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt">
+      <a class="btn btn-g" href="charity-bench.html">Back to results</a>
+      <span class="muted small push">Step 3 of 3</span>
+    </div>
+  </div>
+</div>
+</div>
+</body>
+</html>

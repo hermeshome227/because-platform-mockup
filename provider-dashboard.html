@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Provider dashboard — BeCause</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="banner"><strong>MOCKUP</strong> — static screen, no working data. Fictional provider and figures.</div>
+<div class="shell">
+
+<aside class="sidebar">
+  <div class="sb-brand">BeCause</div>
+  <div class="sb-group">
+    <div class="sb-label">Charity</div>
+    <ul class="sb-nav">
+      <li><a href="charity-brief.html"><span class="dot"></span>Needs brief</a></li>
+      <li><a href="charity-bench.html"><span class="dot"></span>Find providers</a></li>
+      <li><a href="charity-compare.html"><span class="dot"></span>Compare &amp; book</a></li>
+      <li><a href="charity-programme.html"><span class="dot"></span>My programmes</a></li>
+    </ul>
+  </div>
+  <div class="sb-group">
+    <div class="sb-label">Provider</div>
+    <ul class="sb-nav">
+      <li><a class="on" href="provider-dashboard.html"><span class="dot"></span>Dashboard</a></li>
+      <li><a href="provider-offering.html"><span class="dot"></span>My offering</a></li>
+    </ul>
+  </div>
+  <div class="sb-group">
+    <div class="sb-label">Ops</div>
+    <ul class="sb-nav">
+      <li><a href="provider-verification.html"><span class="dot"></span>Verification queue</a></li>
+      <li><a href="join-as-coach.html"><span class="dot"></span>Coach sign-up page</a></li>
+    </ul>
+  </div>
+  <div class="sb-note"><strong>Mockup</strong>Links work. Nothing is saved, submitted or charged.</div>
+</aside>
+
+<div class="main">
+  <div class="topbar">
+    <div class="crumb"><b>Ares Chan</b><span>/</span>Dashboard</div>
+    <div class="topbar-right">
+      <span class="lang"><a class="on" href="provider-dashboard.html">EN</a><a href="provider-dashboard-zh.html">繁中</a></span>
+      <span class="env">Mockup</span>
+      <div class="who"><span class="avatar alt">AC</span>Provider</div>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="page-head">
+      <p class="eyebrow">Provider dashboard</p>
+      <h1>Good morning, Ares</h1>
+      <p class="sub">Your offering is live and visible to 34 charities. Eighteen hours are booked this month.</p>
+    </div>
+
+    <!-- expiring credential warning -->
+    <div class="call warn mb">
+      <span class="t">Action needed in 21 days</span>
+      <p>
+        Your <strong>safeguarding of vulnerable adults</strong> certificate expires on 12 December 2026.
+        If it is not renewed, <strong>your offering is hidden from charities automatically</strong> on that
+        date — existing bookings continue, but no new ones can be made. Upload the renewal and it
+        reappears once verified.
+      </p>
+    </div>
+
+    <div class="grid g4 mb">
+      <div class="stat">
+        <div class="k">Booked this month</div>
+        <div class="v">18<span style="font-size:15px;color:var(--ink-soft);"> hrs</span></div>
+        <div class="d">of 24 available</div>
+      </div>
+      <div class="stat good">
+        <div class="k">Earned this month</div>
+        <div class="v">HK$20,700</div>
+        <div class="d">18 sessions delivered</div>
+      </div>
+      <div class="stat">
+        <div class="k">Next payout</div>
+        <div class="v">Fri 28 Nov</div>
+        <div class="d">HK$6,900 — clears in 4 days</div>
+      </div>
+      <div class="stat">
+        <div class="k">Utilisation</div>
+        <div class="v">75%</div>
+        <div class="d">Booked hours vs available</div>
+      </div>
+    </div>
+
+    <div class="split">
+      <div>
+
+        <div class="card flush mb">
+          <div class="card-h">
+            <h2>Credential wallet</h2>
+            <span class="b b-ok push">4 of 5 valid</span>
+          </div>
+          <table class="d">
+            <thead>
+              <tr><th style="width:42%">Credential</th><th style="width:20%">Status</th><th style="width:20%">Expires</th><th>Checked</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Level 3 Personal Trainer</strong><br><span class="tiny muted">Register of Exercise Professionals</span></td>
+                <td><span class="b b-ok">✓ Valid</span></td>
+                <td class="n muted">No expiry</td>
+                <td class="n small muted">Mar 2026</td>
+              </tr>
+              <tr>
+                <td><strong>First aid at work</strong><br><span class="tiny muted">Hong Kong Red Cross</span></td>
+                <td><span class="b b-ok">✓ Valid</span></td>
+                <td class="n">Nov 2027</td>
+                <td class="n small muted">Mar 2026</td>
+              </tr>
+              <tr>
+                <td><strong>Safeguarding of vulnerable adults</strong><br><span class="tiny muted">Level 2</span></td>
+                <td><span class="b b-warn">Expiring soon</span></td>
+                <td class="n" style="color:var(--amber);font-weight:700;">12 Dec 2026</td>
+                <td class="n small muted">Feb 2026</td>
+              </tr>
+              <tr>
+                <td><strong>Public liability insurance</strong><br><span class="tiny muted">HK$10m cover</span></td>
+                <td><span class="b b-ok">✓ Valid</span></td>
+                <td class="n">Jan 2027</td>
+                <td class="n small muted">Mar 2026</td>
+              </tr>
+              <tr>
+                <td><strong>Sexual Conviction Record Check</strong><br><span class="tiny muted">Hong Kong Police</span></td>
+                <td><span class="b b-ok">✓ Valid</span></td>
+                <td class="n muted">Renewable</td>
+                <td class="n small muted">Aug 2026</td>
+              </tr>
+            </tbody>
+          </table>
+          <div style="padding:14px 18px;border-top:1px solid var(--rule);">
+            <div class="row">
+              <span class="btn btn-g btn-s">Upload renewal</span>
+              <span class="tiny muted">Verification usually completes within 2 working days</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card flush">
+          <div class="card-h">
+            <h2>Upcoming bookings</h2>
+            <a class="push small" href="provider-offering.html">My offering</a>
+          </div>
+          <table class="d">
+            <thead>
+              <tr><th style="width:16%">Date</th><th style="width:30%">Organisation</th><th style="width:30%">Session</th><th class="r">Fee</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="n">Tue 17 Nov</td><td>St Mary's Community Services</td><td>Gentle Movement · 12 people</td><td class="n r">HK$1,150</td></tr>
+              <tr><td class="n">Thu 19 Nov</td><td>Kowloon Carers Network</td><td>Seated Strength · 10 people</td><td class="n r">HK$1,150</td></tr>
+              <tr><td class="n">Tue 24 Nov</td><td>St Mary's Community Services</td><td>Gentle Movement · 12 people</td><td class="n r">HK$1,150</td></tr>
+              <tr><td class="n">Fri 27 Nov</td><td>Wan Chai Youth Centre</td><td>Strength Basics · 8 people</td><td class="n r">HK$980</td></tr>
+            </tbody>
+            <tfoot>
+              <tr><td></td><td colspan="2">4 bookings · week of 17 Nov</td><td class="n r">HK$4,430</td></tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+
+      <div>
+        <div class="card mb">
+          <div class="card-h"><h3>Your listing</h3></div>
+          <div class="card-b">
+            <div class="row" style="margin-bottom:9px;">
+              <span class="b b-ok">● Live</span>
+              <span class="small muted">Visible to 34 charities</span>
+            </div>
+            <div class="kv"><span>Activity</span><span>Seated movement &amp; strength</span></div>
+            <div class="kv"><span>All-in rate</span><span>HK$1,150 / session</span></div>
+            <div class="kv"><span>Districts</span><span>HK Island</span></div>
+            <div class="kv"><span>Language</span><span>Cantonese, English</span></div>
+            <div class="divider" style="margin:12px 0;"></div>
+            <a class="btn btn-g btn-s" href="provider-offering.html" style="display:block;text-align:center;">Edit offering</a>
+          </div>
+        </div>
+
+        <div class="card mb">
+          <div class="card-h"><h3>Payouts</h3></div>
+          <div class="card-b">
+            <div class="kv"><span>Paid last week</span><span>HK$8,050</span></div>
+            <div class="kv"><span>Due Fri 28 Nov</span><span>HK$6,900</span></div>
+            <div class="kv"><span>Invoiced by</span><span>BeCause</span></div>
+            <div class="divider" style="margin:12px 0;"></div>
+            <p class="tiny muted mb0">
+              You are paid weekly, in arrears. You never invoice a charity and you never chase a payment.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-h"><h3>Reliability</h3></div>
+          <div class="card-b">
+            <div class="kv"><span>Sessions delivered</span><span>142</span></div>
+            <div class="kv"><span>Cancellations</span><span>1</span></div>
+            <div class="kv"><span>Charities rebooked</span><span>3</span></div>
+            <div class="divider" style="margin:12px 0;"></div>
+            <p class="tiny muted mb0">These figures appear on your profile. They are recorded by the platform, not written by you.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+</body>
+</html>

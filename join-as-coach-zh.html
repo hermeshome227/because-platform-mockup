@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成為導師 — BeCause</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .jhead{background:#fff;border-bottom:1px solid var(--rule);position:sticky;top:0;z-index:10;}
+  .jwrap{max-width:1060px;margin:0 auto;padding:0 22px;display:flex;align-items:center;
+    gap:16px;height:56px;}
+  .jbrand{font-size:15px;font-weight:750;color:var(--accent);letter-spacing:0;}
+  .jbrand span{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.1em;
+    color:var(--ink-soft);margin-left:9px;}
+  .jbody{max-width:1060px;margin:0 auto;padding:24px 22px 60px;}
+  .jhero{background:linear-gradient(135deg,#0f5c6b 0%,#136f80 100%);color:#fff;
+    border-radius:12px;padding:26px 26px 24px;margin-bottom:20px;}
+  .jhero .k{font-size:10px;letter-spacing:.12em;color:#8ecdd6;font-weight:750;margin-bottom:8px;}
+  .jhero h1{color:#fff;font-size:25px;line-height:1.38;letter-spacing:0;margin-bottom:9px;}
+  .jhero p{color:#cfe6ea;font-size:13px;line-height:1.72;max-width:44em;margin:0;}
+  .jhero .meta{display:flex;gap:26px;margin-top:16px;padding-top:14px;
+    border-top:1px solid rgba(255,255,255,.18);font-size:11.5px;color:#b8dae0;line-height:1.55;}
+  .jhero .meta b{color:#fff;display:block;font-size:12.5px;margin-bottom:1px;}
+  .sec-tag{display:flex;align-items:center;gap:9px;margin:0 0 12px;}
+  .sec-tag .num{width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:750;flex:0 0 22px;}
+  .sec-tag h2{font-size:15px;margin:0;}
+  .req{font-size:9.5px;font-weight:800;letter-spacing:.05em;
+    color:#8f3b35;background:#f8e5e3;padding:2px 6px;border-radius:3px;margin-left:auto;}
+  .lab .star{color:#b5483f;font-weight:800;margin-left:2px;}
+  .avat{display:grid;grid-template-columns:60px repeat(3,1fr);gap:5px;font-size:11px;}
+  .avat .h{font-size:10px;color:var(--ink-soft);font-weight:750;text-align:center;padding-bottom:2px;}
+  .avat .d{font-size:11.5px;color:var(--ink-2);font-weight:600;align-self:center;}
+  .avat .c{border:1px solid var(--rule);border-radius:6px;padding:5px 0;text-align:center;
+    color:var(--ink-soft);background:#fff;font-size:11px;}
+  .avat .c.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700;}
+  .credrow{display:grid;grid-template-columns:1.5fr 1.2fr 0.85fr;gap:7px;margin-bottom:7px;
+    align-items:center;}
+  .credwrap{display:grid;grid-template-columns:12px 1fr;gap:6px;align-items:start;}
+  .drop{border:1.5px dashed #c3d5da;border-radius:9px;padding:18px;text-align:center;
+    background:#fbfdfd;}
+  .drop b{display:block;font-size:12.5px;color:var(--accent);margin-bottom:3px;}
+  .drop span{font-size:11px;color:var(--ink-soft);}
+  .note-ins{background:var(--accent-soft);border:1px solid #cfe4e8;border-radius:8px;
+    padding:11px 13px;margin-top:4px;}
+  .note-ins b{font-size:12px;color:var(--accent);display:block;margin-bottom:3px;}
+  .note-ins p{font-size:11.5px;color:var(--ink-2);margin:0;line-height:1.68;}
+  @media(max-width:820px){.split{display:block;}}
+</style>
+</head>
+<body class="zh">
+<div class="banner"><strong>模型</strong> — 靜態表格，不會提交或儲存。真實提交可於資歷審核頁查看。</div>
+
+<header class="jhead">
+  <div class="jwrap">
+    <a class="jbrand" href="index.html">BeCause<span>導師登記</span></a>
+    <span class="push"></span>
+    <span class="lang"><a href="join-as-coach.html">EN</a><a class="on" href="join-as-coach-zh.html">繁中</a></span>
+    <a class="small" href="provider-verification-zh.html">← 審核佇列</a>
+  </div>
+</header>
+
+<div class="jbody">
+
+  <div class="jhero">
+    <div class="k">成為導師</div>
+    <h1>教您本來就在教的。<br>其餘的交給我們。</h1>
+    <p>
+      機構需要可以放心預約的導師。我們一次過核實您的資歷、以單一全包價格刊登您的服務，並每週付款。
+      您不需要追收發票，亦不需要在現場議價。
+    </p>
+    <div class="meta">
+      <div><b>每週付款</b>由 BeCause 後付</div>
+      <div><b>單一全包價</b>不議價、不加收</div>
+      <div><b>約 10 分鐘</b>完成整份表格</div>
+    </div>
+  </div>
+
+  <div class="split" style="display:flex;gap:20px;">
+    <div style="flex:1.9;min-width:0;">
+
+      <!-- 第一部分 -->
+      <div class="card mb">
+        <div class="card-b">
+          <div class="sec-tag"><span class="num">1</span><h2>基本資料</h2></div>
+
+          <div class="grid g2">
+            <div class="field">
+              <label class="lab">中文全名<span class="star">*</span></label>
+              <input class="inp" value="陳大文">
+            </div>
+            <div class="field">
+              <label class="lab">英文全名 <span class="muted" style="font-weight:500">（須與證書一致）</span></label>
+              <input class="inp" value="CHAN TAI MAN">
+              <label class="chk" style="margin-top:5px;"><span class="box"></span><span class="small">我的證書沒有英文姓名</span></label>
+            </div>
+          </div>
+
+          <div class="grid g2">
+            <div class="field">
+              <label class="lab">顯示名稱 / 稱呼<span class="star">*</span></label>
+              <input class="inp" value="阿文 Sir">
+              <div class="hint">機構看到的名稱，例如：家豪 / Coach Chan。</div>
+            </div>
+            <div class="field">
+              <label class="lab">聯絡電話<span class="star">*</span></label>
+              <input class="inp" value="9xxx xxxx">
+              <div class="hint">不會公開顯示，只用於預約通知。</div>
+            </div>
+          </div>
+
+          <div class="field mb0">
+            <label class="lab">個人簡介<span class="star">*</span></label>
+            <textarea class="inp" rows="4">請說明您的教學經驗、專長，以及最擅長服務的對象 — 長者、照顧者、青年、SEN 組群。兩三句已足夠。</textarea>
+            <div class="hint">此內容會顯示在您的檔案上。有寫明服務對象的導師，獲預約的機會明顯較高。</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 第二部分 -->
+      <div class="card mb">
+        <div class="card-b">
+          <div class="sec-tag"><span class="num">2</span><h2>服務檔案</h2><span class="req">全部必須填寫</span></div>
+
+          <div class="field">
+            <label class="lab">主要教授活動<span class="star">*</span></label>
+            <div class="chips">
+              <span class="chip on">坐姿運動及肌力訓練</span>
+              <span class="chip">紓緩伸展</span>
+              <span class="chip on">基礎肌力</span>
+              <span class="chip">拳擊</span>
+              <span class="chip">體能</span>
+              <span class="chip">其他</span>
+            </div>
+            <div class="hint">請逐項點選。未點選前不會預設選取 — 已選項目會顯示為深綠色。</div>
+          </div>
+
+          <div class="field">
+            <label class="lab">如選擇「其他」，請註明<span class="star">*</span></label>
+            <input class="inp" placeholder="例如：烘焙 / 香薰產品製作 / 頌缽">
+            <div class="hint">選取「其他」後必須填寫。非運動類的身心健康活動同樣歡迎 — 烘焙、香薰、音樂均有機構查詢過。</div>
+          </div>
+
+          <div class="grid g2">
+            <div class="field">
+              <label class="lab">授課語言<span class="star">*</span></label>
+              <div class="chips">
+                <span class="chip on">廣東話</span>
+                <span class="chip">英語</span>
+                <span class="chip">普通話</span>
+              </div>
+            </div>
+            <div class="field">
+              <label class="lab">可服務地區<span class="star">*</span></label>
+              <div class="chips">
+                <span class="chip">香港島</span>
+                <span class="chip on">九龍</span>
+                <span class="chip on">新界東</span>
+                <span class="chip">新界西</span>
+                <span class="chip">離島</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid g2">
+            <div class="field">
+              <label class="lab">每節標準全包價格（每小時）<span class="star">*</span></label>
+              <input class="inp" value="HK$">
+              <div class="hint">只有一個價格。平台沒有額外收費欄位 — 您填的價格就是機構支付的總額。</div>
+            </div>
+            <div class="field">
+              <label class="lab">每月平均可預約總時數<span class="star">*</span></label>
+              <input class="inp" value="24">
+              <div class="hint">用以向機構顯示您的可預約時數。沒有此資料無法為您配對計劃。</div>
+            </div>
+          </div>
+
+          <div class="field mb0">
+            <label class="lab">可授課時段<span class="star">*</span></label>
+            <div class="avat">
+              <div class="h"></div><div class="h">上午</div><div class="h">下午</div><div class="h">晚上</div>
+              <div class="d">星期一</div><div class="c on">早</div><div class="c">午</div><div class="c">晚</div>
+              <div class="d">星期二</div><div class="c on">早</div><div class="c on">午</div><div class="c">晚</div>
+              <div class="d">星期三</div><div class="c on">早</div><div class="c">午</div><div class="c">晚</div>
+              <div class="d">星期四</div><div class="c">早</div><div class="c on">午</div><div class="c">晚</div>
+              <div class="d">星期五</div><div class="c">早</div><div class="c">午</div><div class="c on">晚</div>
+              <div class="d">星期六</div><div class="c on">早</div><div class="c on">午</div><div class="c">晚</div>
+              <div class="d">星期日</div><div class="c">早</div><div class="c">午</div><div class="c">晚</div>
+            </div>
+            <div class="hint">請選取您實際可以授課的所有時段。「全日」不被接納 — 機構是按具體時間預約的。</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 第三部分 -->
+      <div class="card mb">
+        <div class="card-b">
+          <div class="sec-tag"><span class="num">3</span><h2>資歷核實</h2><span class="req">刊登前須完成核實</span></div>
+
+          <div class="field">
+            <label class="lab">最多五項專業資歷<span class="star">*</span></label>
+            <div class="hint" style="margin-bottom:7px;">資歷名稱、頒發機構及到期日三項均須填寫。沒有頒發機構的資歷無法核實。</div>
+            <div class="credwrap" style="margin-bottom:2px;">
+              <span class="idx"></span>
+              <div class="credrow" style="font-size:10px;color:var(--ink-soft);font-weight:750;">
+                <span>資歷名稱</span><span>頒發機構</span><span>到期日 / 永久</span>
+              </div>
+            </div>
+            <div class="credwrap"><span class="idx" style="font-size:11px;color:var(--ink-soft);font-weight:750;">1</span><div class="credrow">
+              <input class="inp" value="三級私人教練"><input class="inp" value="REPs Hong Kong"><input class="inp" value="永久">
+            </div></div>
+            <div class="credwrap"><span class="idx" style="font-size:11px;color:var(--ink-soft);font-weight:750;">2</span><div class="credrow">
+              <input class="inp" value=""><input class="inp" value=""><input class="inp" value="">
+            </div></div>
+            <div class="credwrap"><span class="idx" style="font-size:11px;color:var(--ink-soft);font-weight:750;">3</span><div class="credrow">
+              <input class="inp" value=""><input class="inp" value=""><input class="inp" value="">
+            </div></div>
+            <div class="credwrap"><span class="idx" style="font-size:11px;color:var(--ink-soft);font-weight:750;">4</span><div class="credrow">
+              <input class="inp" value=""><input class="inp" value=""><input class="inp" value="">
+            </div></div>
+            <div class="credwrap"><span class="idx" style="font-size:11px;color:var(--ink-soft);font-weight:750;">5</span><div class="credrow">
+              <input class="inp" value=""><input class="inp" value=""><input class="inp" value="">
+            </div></div>
+          </div>
+
+          <div class="grid g2">
+            <div class="field">
+              <label class="lab">急救證書<span class="star">*</span></label>
+              <input class="inp" value="例如：香港紅十字會">
+              <input class="inp" type="date" value="2027-11-30" style="margin-top:6px;">
+              <div class="hint">頒發機構及到期日。</div>
+            </div>
+            <div class="field">
+              <label class="lab">SCRC 狀態<span class="star">*</span></label>
+              <div class="chips">
+                <span class="chip on">已完成</span>
+                <span class="chip">辦理中</span>
+                <span class="chip">未申請</span>
+              </div>
+              <input class="inp" placeholder="最近查核日期" style="margin-top:6px;">
+            </div>
+          </div>
+
+          <div class="field mb0">
+            <label class="lab">公眾責任保險<span class="star">*</span></label>
+            <div class="grid g2" style="gap:7px;">
+              <input class="inp" placeholder="保險公司">
+              <input class="inp" placeholder="保額，例如 HK$1,000 萬">
+            </div>
+            <input class="inp" type="date" style="margin-top:7px;" value="2027-01-31">
+            <div class="note-ins">
+              <b>沒有保單？仍可申請。</b>
+              <p>
+                個人保單保費高昂，很多導師都沒有。請在下方剔選，我們會為您報價以 BeCause 團體保單承保，
+                按節收回費用 — 通常比獨立投保便宜，並且可讓您的檔案保持符合資格。
+              </p>
+            </div>
+            <label class="chk" style="margin-top:8px;"><span class="box on"></span><span>我希望索取 BeCause 團體保單的報價</span></label>
+          </div>
+        </div>
+      </div>
+
+      <!-- 上載 + 聲明 -->
+      <div class="card">
+        <div class="card-b">
+          <div class="field">
+            <label class="lab">上載證明文件</label>
+            <div class="drop">
+              <b>將證書拖放到此處，或點擊選取</b>
+              <span>PDF、JPG 或 PNG · 最多 10 個檔案 · 每個 20MB</span>
+            </div>
+          </div>
+
+          <div class="call warn">
+            <span class="t">提交前請注意</span>
+            <p>
+              如強制性證書（急救、保險或 SCRC）到期而未及時續期，
+              <strong>您的檔案會自動對機構隱藏</strong>，直至完成重新核實。現有預約會繼續。
+              我們會在每項到期前 30 日通知您。
+            </p>
+          </div>
+
+          <label class="chk"><span class="box on"></span><span>本人確認以上資料真確，並明白如強制性證書到期而未及時續期，服務檔案將會暫時隱藏直至完成核實。<span class="star"> *</span></span></label>
+
+          <div class="row mt">
+            <span class="btn btn-p">提交審核</span>
+            <span class="btn btn-g">儲存後稍後繼續</span>
+            <span class="tiny muted push">核實一般於 2 個工作天內完成</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 右欄 -->
+    <div style="flex:1;min-width:0;">
+      <div class="card mb">
+        <div class="card-h"><h3>為何需要這些資料</h3></div>
+        <div class="card-b">
+          <div class="kv"><span>專業資歷</span><span>機構須交代聘用理由</span></div>
+          <div class="kv"><span>保險</span><span>任何課節前的強制要求</span></div>
+          <div class="kv"><span>SCRC</span><span>服務弱勢組群必須具備</span></div>
+          <div class="kv"><span>單一價格</span><span>永不在現場加收</span></div>
+          <div class="kv"><span>時數</span><span>配對需要具體時間</span></div>
+        </div>
+      </div>
+
+      <div class="card mb">
+        <div class="card-h"><h3>之後會怎樣</h3></div>
+        <div class="card-b">
+          <div style="display:flex;gap:9px;padding:5px 0;font-size:11.5px;line-height:1.6;">
+            <span class="b b-info">1</span><span>我們向頒發機構逐份核對文件</span>
+          </div>
+          <div style="display:flex;gap:9px;padding:5px 0;font-size:11.5px;line-height:1.6;">
+            <span class="b b-info">2</span><span>您設定服務內容及單一全包價格</span>
+          </div>
+          <div style="display:flex;gap:9px;padding:5px 0;font-size:11.5px;line-height:1.6;">
+            <span class="b b-info">3</span><span>機構可以看到並預約您</span>
+          </div>
+          <div style="display:flex;gap:9px;padding:5px 0;font-size:11.5px;line-height:1.6;">
+            <span class="b b-info">4</span><span>每週結算付款，後付</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="call">
+        <span class="t">機構會看到甚麼</span>
+        <p>
+          您的顯示名稱、簡介、教授內容、服務地區、語言、全包價格，以及
+          <strong>核實了甚麼、何時核實</strong>。他們永遠不會看到您的電話號碼 — 所有預約與付款均經 BeCause 處理。
+        </p>
+      </div>
+
+      <div class="call warn">
+        <span class="t">關於此模型</span>
+        <p>
+          本表格已預填示例資料。三份真實提交可於
+          <a href="provider-verification-zh.html">營運資歷審核頁</a>查看，聯絡資料已遮蔽。
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <p class="small muted" style="margin-top:26px;">
+    BeCause — 導師入駐。您的個人資料處理受香港《個人資料（私隱）條例》（第 486 章）及我們的私隱政策規管。
+    此為模型，不會傳送或儲存任何資料。
+  </p>
+</div>
+</body>
+</html>
