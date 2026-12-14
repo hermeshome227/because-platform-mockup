@@ -1,7 +1,7 @@
 {
-  // BeCause - static mockup. Every file in this directory is published as-is:
+  // Kind Active (善動) - static mockup. Every file in this directory is published as-is:
   // no build step, no server code, no bindings.
-  "name": "because-platform",
+  "name": "kind-active",
   "compatibility_date": "2026-12-14",
   "workers_dev": true,
   "assets": {
