@@ -1,4 +1,4 @@
-# BeCause — Thin Platform Mockup
+# 善動 / Kind Active — Thin Platform Mockup
 
 **Built:** 14 December 2026 · **Type:** static HTML mockup, no JavaScript, no working data
 **Live:** https://because-platform.hermeshome227.workers.dev
@@ -81,7 +81,8 @@ Terminology follows Hong Kong usage — 性罪行定罪紀錄查核 for the Sexu
 
 Everything. St Mary's Community Services, Ares Chan, Wong Mei-ling, Chan Kwok-wai, all prices,
 attendance figures, certificate dates and reliability metrics are invented for illustration.
-**"BeCause" has not been trademark-cleared** and collides with an unrelated US company.
+**Names are not trademark-cleared.** The product brand is 善動 / Kind Active; "BeCause" is the
+umbrella and collides with Because Market. Neither has been through a register search.
 
 ## Personal data
 
