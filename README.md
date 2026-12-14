@@ -93,13 +93,25 @@ Personal Data (Privacy) Ordinance (Cap. 486) and must not be published.
 
 ## Deploying
 
-Static assets on Cloudflare Workers via `wrangler.jsonc` — no build step, every file published
-as-is. `html_handling: "none"` is deliberate: it serves exact paths, so `/charity-brief.html` is not
-rewritten to `/charity-brief` with a 307 hop on every internal link.
+Static assets on Cloudflare Workers — no build step, every file published as-is.
 
 ```bash
-cf deploy .          # publishes the current directory
+npx wrangler@4 deploy
 ```
+
+**Use wrangler, not `cf deploy`.** The `cf` CLI reads `cloudflare.config.ts`, which has no
+`assets.directory` field, so it ignores this `wrangler.jsonc`: the Worker gets named after the
+directory and `html_handling` reverts to the default (a 307 hop on every internal link).
+
+`html_handling: "none"` is deliberate — it serves exact paths, so `/charity-brief.html` is not
+rewritten to `/charity-brief`. The side effect is that `/` no longer auto-resolves to `index.html`,
+which is what `_redirects` handles:
+
+```
+/  /index.html  200
+```
+
+Files in `.assetsignore` (the `coaches/` folder, README, config) are never uploaded.
 
 ## What is deliberately excluded
 
